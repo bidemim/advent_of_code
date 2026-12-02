@@ -1,3 +1,4 @@
+from math import prod
 def dusty_shed(ids: list):
     frequency = {}
     max_items = []
@@ -19,7 +20,12 @@ def dusty_shed(ids: list):
         if i <= 2:
             max_items.append(k)
         (max_items)
-    return max_items
+    print(max_items)
+
+    # get the product of max_items
+    result = prod(max_items)
+    return result
+
 
 if __name__ == "__main__":
     id_list = [57, 57, 55, 57, 76, 78, 57, 45, 43, 78, 43, 76, 43, 78, 57, 45, 57, 76, 43, 43, 76]
